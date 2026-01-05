@@ -11,7 +11,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        popup: resolve(__dirname, 'index.html'), // updated from index.html
+        popup: resolve(__dirname, 'popup.html'),
       },
       output: {
         entryFileNames: 'assets/[name].js',
